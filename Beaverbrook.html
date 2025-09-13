@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Silkin v. Beaverbrook Newspaper LTD. </title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="/w3css/3/w3.css">
+
+    <script src="styles.css"></script>
+
+</head>
+<body>
+<!-- This is the top section -->
+
+<!-- Header -->
+    <header>
+        <div class ="white">
+            <h1>Silkin v. Beaverbrook Newspaper LTD. (1957)</h1>
+        </div>
+    </header>
+
+<!-- Nav -->
+    <ul>
+        <li><a href="Home Page.html">Home</a></li>
+        <li><a href="Interactive Map.html">Interactive Map</a></li>
+        <li><a href="Contact Us.html">Contact Us</a></li>
+        <li><a href="Learn About Us.html">Learn About Us</a></li>
+        <li><a href="United Kingdom Map.html">United Kingdom Map</a></li>
+    </ul>
+
+    <div class="casecontainer">
+      <div class="button-column">
+        <button data-info="Lord Silkin was a solicitor of the Supreme Court and was a member of Parliament until 1950. He sought action against Beaverbrook Newspapers, who were the publishers and editors of the Sunday Express, as their recent paper contained a paragraph that contained defamatory statements, such as the implication of hypocrisy in his political conduct."
+        >Facts</button>
+
+        <button data-info="<p><strong>Respondent (Silkin):</p></strong>
+	                        Silkin argued that the words in the statement made by the newspaper were defamatory and libelous, as they made him look insincere, hypocritical and someone who would sacrifice his own personal interests and moral values for selfish gains1.
+	                        <p><strong>Appellant (Beaverbrook Newspaper):</p></strong>
+                            he defendant denied that the claims made against Silkin were defamatory. In addition, they also pleaded that the words they made were fair comments and that they were made without malice on the matter of public interest. They also stated the words they made were based around material facts."
+        >Arguments</button>
+
+        <button data-info="The jury ruled in favor of BeaverBrook Newspaper. Lord Diplock emphasized that people are entitled to hold and express freely on matters regardless of exaggeration. He also emphasized that the statement was made in the matter of public interest, therefore it is not defamatory."
+        >Ruling</button>
+
+        <button data-info="Bevin Marten, a member of the Irish Law Reform Commission, emphasized the importance the case had on defamation suits and a major victory of journalistic freedom."
+        >Aftermath</button>
+      </div>
+
+      <div class="textbox" id="infoBox">
+        Click any button to see information here.
+      </div>
+
+    </div>
+
+<script>
+      const buttons = document.querySelectorAll('.button-column button');
+      const infoBox = document.getElementById('infoBox');
+
+      buttons.forEach(button => {
+        button.addEventListener('click', () => {
+          infoBox.innerHTML = button.getAttribute('data-info');
+        });
+      });
+</script>
+
+
+</body>
+</html>

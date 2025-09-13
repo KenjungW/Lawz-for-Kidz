@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Donoghue v Stevenson</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="/w3css/3/w3.css">
+
+    <script src="styles.css"></script>
+
+</head>
+<body>
+<!-- This is the top section -->
+
+<!-- Header -->
+    <header>
+        <div class ="white">
+            <h1>R v. Dudley and Stephens</h1>
+        </div>
+    </header>
+
+<!-- Nav -->
+    <ul>
+        <li><a href="Home Page.html">Home</a></li>
+        <li><a href="Interactive Map.html">Interactive Map</a></li>
+        <li><a href="Contact Us.html">Contact Us</a></li>
+        <li><a href="Learn About Us.html">Learn About Us</a></li>
+        <li><a href="United Kingdom Map.html">United Kingdom Map</a></li>
+    </ul>
+
+    <div class="casecontainer">
+      <div class="button-column">
+        <button data-info="Four men were aboard a yacht bound for Sydney until it sank. The four men consist of Dudley, Stephens, Parker and Brooks. They were cast away for weeks on end and the youngest of the four, Parker, fell ill. The three men took a vote on whether to kill Parker so that they could live and dine on his corpse. Brooks dissented and took no part in the killing. The three remaining men were rescued and Dudley and Stephens were charged with murder and sentenced to death.  </p>"
+        >Facts</button>
+        <button data-info="<p><strong>Respondent (Dudley and Stephens):</p></strong>
+	                        Dudley and Stephens defended their actions, stating that it was necessary to kill Parker as if they didn’t, they would have died at sea before rescue arrived and it was an involuntary act in order to save their own lives
+	                        <p><strong>Appellant (RF):</p></strong>
+                            The prosecution argued that it was not necessary to kill Parker, as the other men could have bought themselves up and sacrificed themselves and they deliberately chose Parker because he was the weakest of the four. They also argued that upholding this precedent would lead to dangerous rulings in the future "
+        >Arguments</button>
+
+        <button data-info="The judges ruled that Dudley and Stephens did commit murder in this situation. Judge Coleridge ruled that necessity was not a valid reason to commit murder. In addition, the judges ruled that the decision to kill Parker was calculated, as he was the weakest of the four men, and questioned the authority of the men to kill Parker. They were sentenced to death, but due to the extreme circumstances, the sentence was reduced to six months."
+        >Ruling</button>
+
+        <button data-info="Dudley and Stephens remain to be one of the most significant cases in the United Kingdom, as it lays down the outline of necessity and ethical values. Several legal experts criticized the case however, with several legal commentators, such as G. E. Minchin, noted that the case was manipulated against the men’s favor and it was a show trial. ">Aftermath</button>
+      </div>
+
+      <div class="textbox" id="infoBox">
+        Click any button to see information here.
+      </div>
+
+    </div>
+
+<script>
+      const buttons = document.querySelectorAll('.button-column button');
+      const infoBox = document.getElementById('infoBox');
+
+      buttons.forEach(button => {
+        button.addEventListener('click', () => {
+          infoBox.innerHTML = button.getAttribute('data-info');
+        });
+      });
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,496 @@
+;;*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  font-family: "Baskerville", serif;
+}
+
+/* This part makes sures the everything spans across the screen */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+     text-shadow:
+        1px 1px 0 #000,
+}
+
+/* Apply white text color and link */
+.white {
+    color: white;
+}
+
+.outline-text {
+  color: white;
+  text-shadow:
+    -1px -1px 0 #000,
+    1px -1px 0 #000,
+    -1px 1px 0 #000,
+    1px 1px 0 #000;
+}
+
+/* Navigation Bar */
+ul {
+  list-style-type: none;
+  width: 100%;
+  margin: 0px;
+  padding: 0px;
+  overflow: hidden;
+  background-color: #152225;
+  margin-top: 115px;
+  position: fixed;
+  z-index: 11
+}
+
+li {
+  float: left;
+  margin-left: 35px;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 16px 20px;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+li a:hover {
+  background-color: #111;
+  font-size: 25px;
+}
+
+/* Style for header */
+header {
+    background-color: #152238;
+    width: 100%;
+    position: fixed;
+    top: 0; /* Usually needed when position:absolute */
+    left: 0;
+    height: 115px;
+    z-index: 10;
+}
+
+/* Style for h1 inside header */
+header h1 {
+    font-size: 50px;
+    color: white; /* Set text color here instead of separate class */
+    text-indent: 50px; /* If you want indentation */
+}
+
+header p {
+    font-size: 25px;
+    margin: 5px; /* Remove default margin for better control */
+    color: white; /* Set text color here instead of separate class */
+    text-indent: 50px; /* If you want indentation */
+}
+
+
+.content {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      transform: translate(0, -50%);
+      text-align: left;
+      width: 40%;
+      padding-left: 45px;
+      color: white; /* Make sure text is readable */
+      z-index: 10;
+      text-shadow:
+        -1px -1px 0 #000,
+        1px -1px 0 #000,
+        -1px 1px 0 #000,
+        1px 1px 0 #000;
+}
+
+
+.Section_top {
+      width: 100%;
+      height: 100vh;  /* full viewport height */
+      position: fixed;  /* fixed behind header */
+      top: 0;
+      left: 0;
+      z-index: 0;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      animation: change 27.5s infinite ease-in-out; /* Longer for smoother */
+      background-color: #152238; /* Dark color matching your design */
+    }
+
+@keyframes change{
+    0%
+    {
+        background-image: url("https://i.ibb.co/N2MjtkJg/images.jpg");
+    }
+    20%
+    {
+        background-image: url("https://i.ibb.co/gMnhJVD9/red.jpg");
+    }
+    40%
+    {
+        background-image: url("https://i.ibb.co/Wvdg1KRt/gavel.jpg");
+    }
+    60%
+    {
+        background-image: url("https://i.ibb.co/dsmhkBT3/god.jpg");
+    }
+    80%
+    {
+        background-image: url("https://i.ibb.co/gFrSRJgT/courtroomgavel.jpg");
+    }
+    100%
+    {
+        background-image: url("https://i.ibb.co/N2MjtkJg/images.jpg");
+    }
+}
+
+.container-full {
+    position: relative;
+    padding-top: 130px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.img1 {
+  width: 100%;
+  margin-top: 30px;
+  height: 680px;
+  position: fixed;
+  object-fit: cover;
+  object-position: bottom;
+  z-index: 0;
+}
+
+.imgcountry {
+  width: 100%;
+  top: 170px;
+  height: 600px;
+  left: -5%;
+  position: fixed;
+  object-fit: contain;
+  object-position: bottom;
+  z-index: 0;
+}
+
+/* This is all for the US */
+
+.container-usa {
+  position: fixed;
+  width: 262px;   /* Matches image width */
+  height: 135px;  /* Matches image height */
+  overflow: visible;
+  background-size: cover;
+  background-image: url('https://i.ibb.co/WvQfszYJ/IMG-1917.jpg');
+  transition: none;
+  top: 275px;
+  left: 77px;
+  mix-blend-mode: multiply;
+}
+
+.hover-usa {
+  position: absolute;
+  top: 50px;
+  left: 20%;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 10px 20px;
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.05s ease;
+  pointer-events: none;
+  border-radius: 5px;
+  z-index: 101;
+}
+
+.container-usa:hover .hover-usa {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.container-usa:hover {
+  background-image: url('https://i.ibb.co/tTFJfkr7/IMG-1925.jpg');
+  top: 290px;
+  left: 77px;
+  width: 265px;   /* Matches image width */
+  height: 120px;
+  position: fixed;
+}
+
+/* This is all for the UK */
+.container-uk {
+  position: fixed;
+  width: 52px;   /* Matches image width */
+  height: 50px;  /* Matches image height */
+  overflow: visible;
+  background-size: cover;
+  background-image: url('https://i.ibb.co/35ytTyWc/IMG-1918.jpg');
+  transition: none;
+  top: 255px;
+  left: 555px;
+  mix-blend-mode: multiply;
+}
+
+
+.hover-uk {
+  position: absolute;
+  top: 20px;
+  left: -120px;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 10px 20px;
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  border-radius: 5px;
+  z-index: 101;
+}
+
+.container-uk:hover .hover-uk {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.container-uk:hover {
+  background-image: url('https://i.ibb.co/N2mSfCx0/IMG-1926.jpg');
+  top: 253px;
+  left: 550px;
+  width: 59px;   /* Matches image width */
+  height: 53px;
+  position: fixed;
+}
+
+/* Button Css */
+.button {
+  background-color: #2E5A88;
+  border: 1px solid black;
+  width: 12px;              /* small size */
+  height: 12px;             /* small size */
+  padding: 0;               /* no padding to keep size small */
+  border-radius: 1px;       /* 1px border radius for very subtle rounding */
+  position: relative;
+  cursor: pointer;
+  z-index: 30;
+  margin: 6px auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* Clicking animation */
+.button:active {
+  transform: scale(0.8);   /* shrink button on click */
+  box-shadow: 0 0 5px rgba(0,0,0,0.1); /* reduce shadow */
+}
+
+.button-wrapper {
+  position: absolute;
+  display: block;
+  width: 15px;
+  height: 15px;
+  outline: 1px solid red; /* for debugging, remove in production */
+  cursor: pointer;
+  z-index: 20;
+}
+
+.button {
+  width: 12px;
+  height: 12px;
+  border-radius: 1px;
+  background-color: #2E5A88;
+  border: 1px solid black;
+  margin: 6px auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  position: relative;
+  z-index: 30;
+}
+
+.hover-textbox {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  position: absolute;
+  top: 25px; /* adjust to position vertically below button */
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: #f9f9f9;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  border-radius: 5px;
+  box-shadow: 0 0 1px rgba(0,0,0,0.2);
+  pointer-events: none; /* prevents hidden tooltip from capturing pointer events */
+  z-index: 300;
+}
+
+.button-wrapper:hover .hover-textbox {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.hover-textbox::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%) translateY(-100%);
+  border-width: 6px;
+  border-style: solid;
+  border-color: transparent transparent #f9f9f9 transparent;
+}
+
+.contacttext {
+    text-align: center;
+    color: #152225;
+    font-size: 30px;
+    margin-top: 100px;
+    position: relative;
+}
+
+.contactcontainer{
+    margin-top: 260px;
+    border: 1px solid black;
+    position: relative;
+    width: 70%;
+    margin: 0 auto;
+    height: 450px;
+    background-color: #001F4D;
+    padding: 30px 40px;
+
+}
+
+.contactcontainer,
+.contactcontainer label,
+.contactcontainer input-group,
+.contactcontainer input,
+.contactcontainer input::placeholder {
+  color: white;
+  font-family: "Times New Roman";
+
+}
+
+.contactcontainer textarea{
+    color: black;
+    font-family: "Times New Roman";
+}
+
+.input-row{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.input-row .input-group{
+    flex-basis: 44%;
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid white;
+    background: transparent;
+    color: white;
+    outline: none;
+    padding-bottom: 5px;
+    font-size: 16px;
+}
+
+textarea {
+  width: 100%;
+  height: 150px;
+  padding: 12px 20px;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  background-color: #f8f8f8;
+  font-size: 16px;
+  resize: none;
+}
+
+input[type=submit] {
+  background-color: #04AA6D;
+  color: white;
+  padding: 12px 20px;
+  width: 50%;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 30px;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+
+
+
+.custom-alert {
+  display: none;  /* Hidden initially */
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0,0,0,0.5); /* translucent background */
+  z-index: 9999; /* very high z-index */
+  justify-content: center;
+  align-items: center;
+}
+
+.custom-alert-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 300px;
+  text-align: center;
+}
+
+/* All of this at the bottom is for the case pages */
+.casecontainer {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 100vh; /* full viewport height for vertical centering */
+  background-color: #001F4D;
+  padding: 115px 40px 30px 40px;
+  box-sizing: border-box;
+
+  display: flex;
+  justify-content: center; /* horizontal centering */
+  align-items: center;     /* vertical centering */
+}
+
+.button-column {
+   width: 220px;
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+   padding: 25px;
+}
+.button-column button {
+   background-color: #5288C8;
+   border: none;
+   color: white;
+   font-size: 19px;
+   padding: 17px;
+   cursor: pointer;
+   border-radius: 6px;
+   transition: background-color 0.3s ease;
+}
+
+.button-column button:hover {
+   background-color: #4676B4;
+}
+
+.textbox {
+   flex-grow: 1;
+   background-color: #F5F7FA;
+   padding: 35px;
+   font-size: 18px;
+   line-height: 1.6;
+   color: #223344;
+   border-left: 5px solid #346699;
+   overflow-y: auto;
+   user-select: text;
+   width: 50%;
+   min-height: 30vh;
+}

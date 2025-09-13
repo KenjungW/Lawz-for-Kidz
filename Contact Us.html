@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Map</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="/w3css/3/w3.css">
+    <script type="text/javascript"
+            src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+        <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+        <script type="text/javascript">
+          // Initialize EmailJS with your public key
+          (function(){
+            emailjs.init("b0qEWRF9L3Bm8Bin8");
+          })();
+
+          // Show the custom alert with a message
+          function showAlert(message) {
+            document.getElementById("custom-alert-message").textContent = message;
+            document.getElementById("custom-alert").style.display = "flex";
+          }
+
+          // Close the custom alert box
+          function closeAlert() {
+            document.getElementById("custom-alert").style.display = "none";
+          }
+
+          // Form submission handler
+          function sendMail(event) {
+            event.preventDefault(); // Prevent form from submitting traditionally
+            console.log("sendMail called");
+
+            // Collect form values
+            let parms = {
+              name: document.getElementById("name").value,
+              email: document.getElementById("email").value,
+              subject: document.getElementById("subject").value,
+              message: document.getElementById("message").value
+            };
+
+            // Send email via EmailJS service and template
+            emailjs.send("service_jn61m04", "template_0dx7cji", parms)
+              .then(function(response) {
+                console.log("Email sent successfully", response);
+                showAlert("Email Sent!");
+              })
+              .catch(function(err) {
+                console.error("Failed to send email", err);
+                showAlert("Failed to send email: " + err.text);
+              });
+          }
+</script>
+
+
+
+    <script src="styles.css"></script>
+
+
+</head>
+
+
+<body>
+
+  <div id="custom-alert" class="custom-alert">
+    <div class="custom-alert-content">
+      <span id="custom-alert-message"></span>
+      <button onclick="closeAlert()">OK</button>
+    </div>
+  </div>
+
+<!-- This is the top section -->
+
+<!-- Header -->
+    <header>
+        <div class ="white">
+            <h1>Contact Us</h1>
+        </div>
+    </header>
+
+
+<!-- Nav -->
+    <ul>
+        <li><a href="Home Page.html">Home</a></li>
+        <li><a href="Interactive Map.html">Interactive Map</a></li>
+        <li><a href="#Contact Us.html">Contact Us</a></li>
+        <li><a href="Learn About Us.html">Learn About Us</a></li>
+    </ul>
+
+            <div class="container-full">
+        <div class="contacttext">We are happy to accept your inquiries and feedback</div>
+        <div class="contactcontainer">
+            <form onsubmit="sendMail(event)">
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                </div>
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your email" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="subject">Main Issue</label>
+                        <input type="text" id="subject" name="subject" placeholder="Your issue" required>
+                    </div>
+                </div>
+                <label for="message">Write Your Inquiry</label>
+                <textarea id="message" name="message" placeholder="Write your inquiry in here...." required></textarea>
+                <input type="submit" value="Submit">
+            </form>
+        </div>
+    </div>
+
+
+
+
+</body>
+
+
+</html>
+
+
+

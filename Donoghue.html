@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Donoghue v Stevenson</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="/w3css/3/w3.css">
+
+    <script src="styles.css"></script>
+
+</head>
+<body>
+<!-- This is the top section -->
+
+<!-- Header -->
+    <header>
+        <div class ="white">
+            <h1>Donoghue v Stevenson</h1>
+        </div>
+    </header>
+
+<!-- Nav -->
+    <ul>
+        <li><a href="Home Page.html">Home</a></li>
+        <li><a href="Interactive Map.html">Interactive Map</a></li>
+        <li><a href="Contact Us.html">Contact Us</a></li>
+        <li><a href="Learn About Us.html">Learn About Us</a></li>
+        <li><a href="United Kingdom Map.html">United Kingdom Map</a></li>
+    </ul>
+
+    <div class="casecontainer">
+      <div class="button-column">
+        <button data-info="<p>In 1928, Mrs. Mary Donoghue entered a cafe with a friend in Paisley. The friend ordered ice cream paired with ginger beer for Donoghue. The bottle containing the ginger beer was black and opaque. Once the waiter poured the ginger beer into a glass, the remains of a decomposed snail floated up. The sheer shock caused her abominable pain and had to be treated in the hospital</p>
+                            <p>It is also important to note a similar hearing, Mullen v AG Barr & Co Ltd, where three children fell ill after consuming ginger beer tainted with the decomposing body of a rat. The court ruled in favor of AG Barr & Co Ltd, as the manufacturer can only owe a duty of care to the ultimate consumer if a contract had been established.</p>
+                            <p>Donoghue sued the manufacturer of the ginger beer, Mr. Stevenson. The Outer House ruled in favor of Donoghue, stating that manufacturers should face liability for the negligent preparation of food, with Lord Moncrieff dismissing the Mullen decision. However, after an appeal by Stevenson, the decision was reversed by the Inner House. Donoghue then pleaded her case to the House of Lords. </p>"
+        >Facts</button>
+
+        <button data-info="<p><strong>Respondent (Stevenson):</p></strong>
+	                        Stevenson argues that as it was the friend who was the one who bought the ginger beer, the manufacturer had no contract with Donoghue, meaning Stevenson had no duty of care towards Donoghue. Stevenson also argued that ginger beer that he manufacturers didn’t fall under the two exceptions, where the product was inherently dangerous or where there were any noticeable defects.
+	                        <p><strong>Appellant (Donoghue):</p></strong>
+                            Donoghue argues that as she had experienced damage and injuries from Stevenson’s negligence, she should be entitled to compensation. She also argues that the view held by the lower court, when a manufacturer owes no duty of care to someone where no contract was established unless it is a dangerous weapon, is too narrow. Rather, the manufacturer should owe duty of care depending on the circumstances, such as if the manufacturer is careless. "
+        >Arguments</button>
+
+        <button data-info="<p><strong>Majority Ruling:</p></strong>
+	                        In a 3-2 decision, the House of Lords ruled in favor of Donoghue. The Court established that manufacturers have to owe a duty of care to the ultimate consumer, regardless if they had made a direct contract1. The court also separated negligence away from contract law, allowing negligence to be claimed even without a contract. Lord Atkin also established the Neighbor’s clause, where manufacturers have to do anything to prevent damage to “their neighbor”.
+	                        <p><strong>Dissenters:</p></strong>
+	                        The dissenters believed that the law should not extend beyond what was already established, with the exception to inherently dangerous products like explosives1. Additionally, including third parties into contract laws would cause an immense burden on manufacturers. "
+        >Ruling</button>
+
+        <button data-info="Donoghue v. Stevenson had a lasting impact on British law and a revolutionary step for common law, particularly in tort and negligence cases. University of Strathclyde law lecturer Dr. Jonathan Brown called Donoghue v. Stevenson “probably the most famous case in the whole Commonwealth world of the Common Law”. Donoghue was also met with criticism, as in a speech by Justice James Edelman of Australia, he argued that Lord Atkins’s reasoning was beyond the scope of law without legal explanations and how Atkins’s reviews were based more on his moral compass rather than legal reasoning"
+        >Aftermath</button>
+      </div>
+
+      <div class="textbox" id="infoBox">
+        Click any button to see information here.
+      </div>
+
+    </div>
+
+<script>
+      const buttons = document.querySelectorAll('.button-column button');
+      const infoBox = document.getElementById('infoBox');
+
+      buttons.forEach(button => {
+        button.addEventListener('click', () => {
+          infoBox.innerHTML = button.getAttribute('data-info');
+        });
+      });
+</script>
+
+
+</body>
+</html>
